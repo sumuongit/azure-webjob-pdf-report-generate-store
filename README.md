@@ -44,9 +44,14 @@ The original implementation was developed for a client and deployed as an Azure 
 
 ## Configuration
 
-The original application uses database and Azure Storage configuration settings.
+The application requires SQL Server and Azure Blob Storage connection strings.
 
-Replace the example values with your own configuration. Do not commit actual credentials, connection strings, storage keys or other sensitive information.
+1. Copy `App.config.example` and rename the copy to `App.config`.
+2. Update the `SqlConnectionString` with your SQL Server credentials and database details.
+3. Update the `StorageConnectionString` with your Azure Storage account name and access key.
+4. Save the configuration before building and running the application.
+
+**Note:** `App.config` contains local configuration and credentials and is excluded from version control. Only `App.config.example`, containing placeholder values, is included in this repository. Never commit actual credentials or access keys.
 
 ## Deployment
 
