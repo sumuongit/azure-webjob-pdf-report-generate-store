@@ -12,14 +12,15 @@ The original implementation was developed for a client and deployed as an Azure 
 
 The following diagram illustrates the report-generation workflow, from retrieving product data to storing the generated PDF in Azure Blob Storage.
 
+```mermaid
 flowchart TD
-    A["Azure WebJob<br/>Automated Execution"] 
+    A["Azure WebJob"]
     B["SQL Server<br/>Retrieve Product Data"]
-    C["Data Processing<br/>Prepare Report Content"]
-    D["HTML Renderer<br/>Render Report Layout"]
-    E["PDFsharp<br/>Generate PDF Document"]
+    C["Data Processing"]
+    D["HTML Renderer"]
+    E["PDFsharp"]
     F["Generated PDF Report"]
-    G["Azure Blob Storage<br/>Store PDF Report"]
+    G["Azure Blob Storage"]
 
     A --> B
     B --> C
@@ -27,14 +28,6 @@ flowchart TD
     D --> E
     E --> F
     F --> G
-
-    classDef azure fill:#e8f2ff,stroke:#2878c8,color:#174675
-    classDef process fill:#f1f3f5,stroke:#687786,color:#263442
-    classDef output fill:#e7f5eb,stroke:#27834a,color:#175b32
-
-    class A,G azure
-    class B,C,D,E process
-    class F output
 
 ## Features
 
