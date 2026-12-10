@@ -8,6 +8,34 @@ The application retrieves product data from SQL Server, processes the informatio
 
 The original implementation was developed for a client and deployed as an Azure WebJob. This public repository contains a limited version of the implementation, with certain client-specific configurations and deployment details excluded.
 
+## Architecture and Workflow
+
+The following diagram illustrates the report-generation workflow, from retrieving product data to storing the generated PDF in Azure Blob Storage.
+
+flowchart TD
+    A["Azure WebJob<br/>Automated Execution"] 
+    B["SQL Server<br/>Retrieve Product Data"]
+    C["Data Processing<br/>Prepare Report Content"]
+    D["HTML Renderer<br/>Render Report Layout"]
+    E["PDFsharp<br/>Generate PDF Document"]
+    F["Generated PDF Report"]
+    G["Azure Blob Storage<br/>Store PDF Report"]
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+
+    classDef azure fill:#e8f2ff,stroke:#2878c8,color:#174675
+    classDef process fill:#f1f3f5,stroke:#687786,color:#263442
+    classDef output fill:#e7f5eb,stroke:#27834a,color:#175b32
+
+    class A,G azure
+    class B,C,D,E process
+    class F output
+
 ## Features
 
 - Automated PDF report generation.
@@ -58,3 +86,7 @@ The application requires SQL Server and Azure Blob Storage connection strings.
 The original application was deployed and executed as an Azure WebJob.
 
 The public repository is a limited version intended to demonstrate the core application logic. Client-specific deployment configurations and certain implementation details are not included.
+
+## License
+
+Add a repository-level license only if you have the rights to license the project and its included components.
