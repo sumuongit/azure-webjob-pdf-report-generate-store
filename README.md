@@ -28,7 +28,7 @@ flowchart TD
     D --> E
     E --> F
     F --> G
-
+```
 ## Features
 
 - Automated PDF report generation.
