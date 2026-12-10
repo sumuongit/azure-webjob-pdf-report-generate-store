@@ -1,10 +1,14 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <connectionStrings>
     <!-- The format of the connection string is "DefaultEndpointsProtocol=https;AccountName=NAME;AccountKey=KEY" -->
     <!-- For local execution, the value can be set either in this config file or through environment variables -->
-    <add name="SqlConnectionString" connectionString="data source=LAPTOP-EMO205E2;initial catalog=Faktum_Test_DB;persist security info=True;user id=sa;password=sa123456;MultipleActiveResultSets=True;App=EntityFramework" providerName="System.Data.EntityClient" />
-    <add name="StorageConnectionString" connectionString="DefaultEndpointsProtocol=https;AccountName=;AccountKey=;EndpointSuffix=core.windows.net" />
+      
+    <!-- SQL Server connection -->
+    <add name="SqlConnectionString" connectionString="data source=YOUR_SQL_SERVER;initial catalog=YOUR_DATABASE;persist security info=True;user id=YOUR_USERNAME;password=YOUR_PASSWORD;MultipleActiveResultSets=True;App=EntityFramework" providerName="System.Data.EntityClient" />
+
+    <!-- Azure Blob Storage connection -->
+    <add name="StorageConnectionString" connectionString="DefaultEndpointsProtocol=https;AccountName=YOUR_STORAGE_ACCOUNT_NAME;AccountKey=YOUR_STORAGE_ACCOUNT_KEY;EndpointSuffix=core.windows.net" />
   </connectionStrings>
     <startup> 
     <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.7.2" />
