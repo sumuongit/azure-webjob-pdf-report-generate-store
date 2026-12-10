@@ -15,7 +15,7 @@ The following diagram illustrates the report-generation workflow, from retrievin
 ```mermaid
 flowchart TD
     A["Azure WebJob"]
-    B["SQL Server<br/>Retrieve Product Data"]
+    B["SQL Server<br/>Retrieve Data"]
     C["Data Processing"]
     D["HTML Renderer"]
     E["PDFsharp"]
