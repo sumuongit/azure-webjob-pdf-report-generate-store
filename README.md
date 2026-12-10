@@ -19,8 +19,8 @@ flowchart TD
     C["Data Processing"]
     D["HTML Renderer"]
     E["PDFsharp"]
-    F["Generated PDF Report"]
-    G["Azure Blob Storage"]
+    F["Generated<br/>PDF Report"]
+    G["Azure<br/>Blob Storage"]
 
     A --> B
     B --> C
